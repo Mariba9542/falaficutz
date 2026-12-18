@@ -1,0 +1,106 @@
+body {
+    background-color: rgb(179, 23, 47);
+    font-family: Arial;
+    color: black;
+    margin: 0;
+} 
+
+div {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+} 
+
+header {
+    background-color: rgb(32, 71, 47);
+    color: white;
+    text-align: center;
+    padding: 20px;
+} 
+
+header h1 {
+    font-size: 32px;
+} 
+
+header p {
+    font-size: 18px;
+} 
+
+nav {
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+} 
+
+nav p {
+    color: white;
+    font-size: 16px;
+} 
+
+section {
+    text-align: center;
+    padding: 20px;
+} 
+
+section img {
+    width: 23%;
+    height: 180px;
+} 
+
+article {
+    background-color: lavenderblush;
+    padding: 20px;
+    margin: 20px;
+} 
+
+article h2 {
+    color: darkmagenta;
+    text-align: center;
+} 
+
+article p {
+    font-size: 17px;
+    padding: 5px;
+} 
+
+form {
+    background-color: lavender;
+    padding: 20px;
+    width: 70%;
+    margin: auto;
+} 
+
+label {
+    font-weight: bold;
+} 
+
+input {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+} 
+
+select {
+    width: 99%;
+    padding: 10px;
+} 
+
+button {
+    background-color: darkmagenta;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+} 
+
+button:hover {
+    background-color: purple;
+    color: white;
+} 
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

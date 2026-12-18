@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Falafi Cutz & Hairstyling</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head> 
+
+<body> 
+
+    <div>
+        <header>
+            <hr>
+            <h1>Falafi Cutz & Hairstyling</h1>
+            <hr>
+            <p>Beauty, Style and Confidence</p>
+            <p>Get That Fresh Feeling</p>
+            <p>LOOKING GOOD!! :)</p>
+            <hr>
+        </header> 
+                <section>
+                    <img src="Falafip1.jpg" alt="Salon hairstyle">
+                </section> 
+            <hr>
+        <nav>
+            <p>Home | Our Services | Book Appointment</p>
+        </nav> 
+            <hr>
+                <section>
+                    <img src="Falafip2.jpg" alt="Salon hairstyle">
+                </section> 
+            <hr>
+        <article>
+            <h2>Our Services and Prices</h2>
+            <hr>
+            <p>We are best in town, to offer the following:</p>
+            <p>Waxing - KSh 5,000</p>
+            <p>Dreadlocks - KSh 8,000</p>
+            <p>Braiding - KSh 5,000</p>
+            <p>Nails - KSh 1,000</p>
+            <p>Haircut - KSh 750</p>
+        </article> 
+                <section>
+                    <img src="Falafip3.jpg" alt="Salon hairstyle">
+                </section> 
+        <section>
+            <hr>
+            <h2>Book Your Appointment</h2> 
+            <hr>
+            <form id="bookingForm" action="process.php" method="POST"> 
+            
+                <label>Full Name</label>
+                <input type="text" id="fullname" name="fullname" required>
+                <br><br> 
+
+                <label>Phone Number</label>
+                <input type="text" id="phone" name="phone" required>
+                <br><br> 
+
+                <label>Email Address</label>
+                <input type="email" id="email" name="email" required>
+                <br><br> 
+
+                <label>Select Service</label>
+                <select id="service" name="service" required>
+                    <option value="">Choose a service</option>
+                    <option value="Waxing">Waxing</option>
+                    <option value="Dreadlocks">Dreadlocks</option>
+                    <option value="Braiding">Braiding</option>
+                    <option value="Nails">Nails</option>
+                    <option value="Haircut">Haircut</option>
+                </select> 
+                <p id="servicePrice">Service Price: KSh 0</p> 
+                
+                <label>Appointment Date</label>
+                <input type="date" id="appointment_date" name="appointment_date" required>
+                <br><br> 
+                
+                <button type="submit">Book Appointment</button> 
+                <section>
+                    <img src="Falafip4.jpg" alt="Salon hairstyle">
+                </section> 
+                <p id="message"></p> 
+
+            </form>
+        </section> 
+
+        <footer>
+            <hr>
+            <p>Copyright 2026 Falafi Cutz & Hairstyling</p>
+            
+            <p>Location: Roysambu, Nairobi, Kenya</p>
+            
+            <p>Selfcare ni Important Ajab!!</p>
+            <hr>
+
+        </footer> 
+
+    </div> 
+
+</body>
+</html>
